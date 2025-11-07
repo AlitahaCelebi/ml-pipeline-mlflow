@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+venv/
+mlruns/
+models/
+*.log
+feature_importance.csv
+.vscode/
